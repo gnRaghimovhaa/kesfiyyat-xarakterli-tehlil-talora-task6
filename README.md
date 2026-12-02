@@ -1,4 +1,4 @@
-# Task #6: Kəşfiyyat Xarakterli Təhlil (EDA)
+# Task-6: Kəşfiyyat Xarakterli Təhlil (EDA)
 
 
 ## Layihə haqqında
